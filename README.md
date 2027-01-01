@@ -46,7 +46,7 @@ Building expertise in AI automation, information security management and AI gove
 ## Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/umitceylan-ai)
-- [Hızlıcası](https://hizlicasi.com.tr)
+- [ZEKVIA](https://zekvia.com.tr/)
 
 ## Türkçe
 
